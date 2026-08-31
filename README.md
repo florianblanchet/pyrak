@@ -1,3 +1,5 @@
+
+
 # PyRAK
 
 Give the RAK (IMT ATLANTIQUE Engineering School Canteen) through a Facebook Messenger Chatbot. The menu is collected at the URL: http://services.telecom-bretagne.eu/rak/.
@@ -34,4 +36,4 @@ or
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
 
-Make sure to add FB_ACCESS_TOKEN and FB_VERIFY_TOKEN to the Heroku environment variables and change the facebook developer Webhook with your new domain.
+Make sure to add FB_ACCESS_TOKEN, FB_VERIFY_TOKEN, and MY_ID to the Heroku environment variables and change the facebook developer Webhook with your new domain.
